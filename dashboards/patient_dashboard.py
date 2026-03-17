@@ -356,10 +356,6 @@ def show_category_view():
                     if code == "E6":
                         st.session_state.view = "m30"
                         st.rerun()
-                    else:
-                        st.session_state.selected_module = module
-                        st.session_state.view = "module"
-                        st.rerun()
                 st.markdown("---")
     
     st.divider()
